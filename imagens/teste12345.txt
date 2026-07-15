@@ -1,0 +1,126 @@
+<html>
+<head>
+<title>Aplicativo Supermercados Irani</title>
+<head>
+<style>
+body {
+
+background-image: url(TelaPrincipal.png);
+  	background-size: cover;
+        background-size: cover;}
+
+img{
+	border:3px solid White;
+	border-radius:50%;
+	-moz-border-radius:50%;
+	-webkit-border-radius:50%;}
+}
+</style>
+</head>
+
+<!--___________________________________________Primeiro____________________________________________________ -->
+<body>
+<style tyle="text/css">
+div.quadrinhoarredondado {
+    margin-top: 10%;
+    padding: 1%;
+    text-align: center;
+    display: inline-block
+
+
+    border-radius: 10px;	
+    -moz-border-radius: 10px;
+    -webkit-border-radius: 20px;}
+
+div.quadrinhoarredondado:hover {
+	 margin-top: 30%;
+    padding: 3%;
+    text-align: center;
+    display: inline-block
+
+
+    border-radius: 10px;	
+    -moz-border-radius: 10px;
+    -webkit-border-radius: 20px;}
+}
+</style>
+<!--_________________________________________Segundo - Cartao Irani_______________________________________ -->
+<style tyle="text/css">
+div.quadrinhoarredondado1 {
+    margin-top: 1%;
+    padding: 1%;
+    text-align: center;
+
+    border-radius: 10px;	
+   -moz-border-radius: 10px;
+   -webkit-border-radius: 20px;}
+</style>
+
+
+
+
+<div class=quadrinhoarredondado><td><br>
+
+<!--<a href="http://www.sigacred.com.br/"><img src="SigaCred.PNG" img width=120 height=120 class="img-circle" /></a>-->
+
+<a href="https://servicos.spc.org.br/spc/controleacesso/autenticacao/entry.action"><img src="SPC.png" img width=120 height=120 class="img-circle" /></a>
+
+<a href="https://www.scpc.inf.br/cgi-bin/spcnweb?HTML_PROGRAMA=md000008.int&HTML_IMAGEM=/spcn/imagens/logosentrada/acp.jpg&HTML_CSS=/spcn/imagens/logosentrada/acp.css&HTML_ENTIDADE=80000"><img src="Acp.png" img width=120 height=120 class="img-circle" /></a>
+
+<a href="http://www.ticket.com.br/portal/portalcorporativo/empresa/produtos/ticket-restaurante/"><img src="Ticket.png" img width=120 height=120 class="img-circle" /></a>
+
+<a href="http://www.fazenda.pr.gov.br/"><img src="SecretariaFazenda.png" img width=120 height=120 class="img-circle" /></a>
+
+<a href="https://si-web.sicredi.com.br/boletoweb/BoletoWeb.servicos.Index.task"><img src="SicrediBoleto.png" img width=120 height=120 class="img-circle" /></a>
+	
+<a href="https://www.coopercard.com.br/Portal/Pagina/Saldo"><img src="CooperCred.png" img width=120 height=120 class="img-circle" /></a>
+
+<a href="http://www.ibge.gov.br/home/geociencias/areaterritorial/area.shtm"><img src="Ibge.png" img width=120 height=120 class="img-circle" /></a>
+
+<a href="https://sistema.grupocentralcobrancas.com.br/SistemaCentral/login.php"><img src="GrupoCentral.png" img width=120 height=120 class="img-circle" /></a>
+
+<a href="http://www.alelo.com.br/consulta-saldo-extrato-alelo.html"><img src="Alelo.png" img width=120 height=120 class="img-circle" /></a>
+
+<a href="http://www.sintegra.gov.br/"><img src="Sintegra.png" img width=120 height=120 class="img-circle" /></a>
+
+<a href="http://www.receita.fazenda.gov.br/PessoaJuridica/CNPJ/cnpjreva/Cnpjreva_Solicitacao.asp"><img src="ReceitaFederal.png" img width=120 height=120 class="img-circle" /></a>
+
+<a href="https://web.whatsapp.com/"><img src="WhatsApp.png" img width=120 height=120 class="img-circle" /></a>
+
+<a href="https://www.portalcard.com.br/adm/DOTNET/Entrada_Principal.aspx"><img src="Cresol.png" img width=120 height=120 class="img-circle" /></a>
+
+<a href="https://webmail.emailexchangeonline.com/"><img src="Outllok.png" img width=120 height=120 class="img-circle" /></a>
+
+<a href="https://irani.izio.com.br/login"><img src="EdicaoClubi.png" img width=120 height=120 class="img-circle" /></a>
+
+<a href="https://portalfornecedor.grupomarista.org.br"><img src="Marista.png" img width=120 height=120 class="img-circle" /></a>
+
+<a href="https://estatisticas.marketeasy.store/login"><img src="Marketeasy.png" img width=120 height=120 class="img-circle" /></a>
+
+<a href="https://fretes.marketeasy.store/login"><img src="Frete.png" img width=120 height=120 class="img-circle" /></a>
+
+<a href="https://central.bonuscred.com.br/bnc/one/?c=login&a=p2"><img src="BonusCred.png" img width=120 height=120 class="img-circle" /></a>
+
+
+<div class=quadrinhoarredondado1><td><br>
+
+
+<a href="https://cartaoirani.connect.dock.tech/moduloatendimento"><img src="ModuloAtendimento.png" img width=100 height=100></a> </td>
+
+<a href="https://cartaoirani.connect.dock.tech/modulosac"><img src="ModuloSAC.png" img width=100 height=100></a> </td>
+
+<a href="https://cartaoirani.connect.dock.tech/Controle?manipulador=Login"><img src="ModuloRetaguarda.png" iimg width=100 height=100></a> </td>
+
+<a href="https://cartaoiraniconvenio.connect.dock.tech/Controle?manipulador=Login"><img src="ModuloConvenio.png" iimg width=100 height=100></a> </td>
+
+<a href="https://www.creddefense.com/index.php/site/login"><img src="CredDefense.png"" img width=100 height=100></a> </td>
+
+<a href="http://www.superirani.com.br/clubi/cadastro.php"><img src="CadastroClubi.png"" img width=100 height=100></a> </td>
+
+<a href="http://www.buscacep.correios.com.br/sistemas/buscacep/buscaCep.cfm"><img src="Correios.png" iimg width=100 height=100></a> </td>
+
+
+
+</body>
+</head>
+</html>

@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portal Supermercados Irani</title>
+
+<link rel="stylesheet" href="inicio2.css">
+<script src="inicio2.js" defer></script>
+</head>
+
+<body>
+
+<div id="fundo"></div>
+
+<header class="topo">
+
+    <div class="barra-superior">
+        
+        <a class="destaque-chamado" href="https://webexch19.emailexchangeonline.com/owa/?path=/mail/action/compose&to=meajuda@grupoirani.com.br" target="_blank">Abra aqui seu chamado </a>
+        <button type="button" id="botaoAvisos" class="destaque-aviso-add">📢 Adicionar aviso</button>
+    </div>
+
+    <div class="menu-superior">
+
+        <div class="grupo-esquerda">
+
+            <div class="logo">
+                <a href="inicio2.html">
+                    <img id="logoRotativo" src="logo/LogoIrani.png" alt="Irani">
+                    
+                </a>
+            </div>
+
+            <nav class="menu">
+                <a href="inicio.html" class="ativo">🏠 Início</a>
+            </nav>
+
+        </div>
+
+        <div id="avisoExtra" class="aviso-clima"></div>
+
+        <div class="info-clima">
+            <div id="clima"></div>
+            <div id="dataAtual"></div>
+        </div>
+
+    </div>
+
+    <div class="faixa-aviso" id="fraseDia"></div>
+
+    
+
+</header>
+
+
+<main>
+
+<div class="layout-principal">
+
+    <div class="coluna-principal">
+
+        <h1>Favoritos</h1>
+        <div class="grade grade-favoritos">
+
+            <a class="app grande cheia" data-desc="Converse com colegas e times pelo WhatsApp Web." href="https://web.whatsapp.com/" target="_blank">
+                <img src="imagens/massage.jpg">
+                <span>WhatsApp</span>
+            </a>
+
+            <a class="app grande cheia" data-desc="Acesse seu e-mail corporativo e agenda." href="https://webmail.emailexchangeonline.com/" target="_blank">
+                <img src="imagens/Outllok.png">
+                <span>Outlook</span>
+            </a>
+
+            <a class="app grande fundo-ercard" data-desc="Sistema de gestão de cartões e benefícios ErCard." href="https://ipcard.ercard.com.br:9433/ErCardWeb//" target="_blank">
+                <img src="imagens/ip.png">
+                <span>ErCard</span>
+            </a>
+
+            <a class="app grande cheia" data-desc="Plataforma de gestão comercial e reposição Mercafácil." href="https://mf-login.mercafacil.com/#/" target="_blank">
+                <img src="imagens/mercafacil.png">
+                <span>Mercafácil</span>
+            </a>
+
+            <a class="app grande" data-desc="Sistema de gestão de pessoas (RH) Senior." href="https://platform.senior.com.br/" target="_blank">
+                <img src="imagens/sen.png">
+                <span>Senior</span>
+            </a>
+
+            <a class="app grande" data-desc="Consulta de restrição e proteção ao crédito (SPC)." href="https://servicos.spc.org.br/spc/controleacesso/autenticacao/entry.action" target="_blank">
+                <img src="imagens/SPC.png">
+                <span>SPC</span>
+            </a>
+
+            <a class="app grande" data-desc="Plataforma de pagamentos e recargas Zeeppay." href="https://irani.zeeppay.com.br/app/login" target="_blank">
+                <img src="imagens/zeeppay.png">
+                <span>Zeeppay</span>
+            </a>
+
+            <a class="app grande" data-desc="Autenticação do sistema de captura de pagamentos Fiserv/Sitef." href="https://oauth.softwareexpress.com.br/auth/realms/sitefhospedado/protocol/openid-connect/auth?response_type=code&client_id=sitefweb&scope=openid&state=x8DJjrSL2RaJfN85gjm4_hGvJ1Haxk5ypyufZzgznOQ%3D&redirect_uri=https://sitef2.softwareexpress.com.br/sitefweb/login/oauth2/callback/keycloak&nonce=RBURwXjlHxjWqIk1Kgd_qL2rIgR3HTzcamfr4rafQDY" target="_blank">
+                <img src="imagens/fiser.png">
+                <span>Fiserv</span>
+            </a>
+
+            <a class="app grande" data-desc="Programa de vantagens e cashback Clubi." href="https://clubi.querovantagens.com/home" target="_blank">
+                <img src="imagens/CadastroClubi.png">
+                <span>Clubi</span>
+            </a>
+
+            <a class="app grande" data-desc="Verifique se algum site ou serviço está fora do ar." href="https://downdetector.com.br/" target="_blank">
+                <img src="imagens/down.png">
+                <span>DownDetector</span>
+            </a>
+
+        </div>
+
+
+        <h2 style="margin-top:40px">Demais aplicativos</h2>
+
+        <div class="grade grade-outros">
+
+            <a class="app pequeno" data-desc="Consulta de associados da Associação Comercial." href="https://www.scpc.inf.br/cgi-bin/spcnweb?HTML_PROGRAMA=md000008.int&HTML_IMAGEM=/spcn/imagens/logosentrada/acp.jpg&HTML_CSS=/spcn/imagens/logosentrada/acp.css&HTML_ENTIDADE=80000" target="_blank">
+                <img src="imagens/Acp.png">
+                <span>ACP</span>
+            </a>
+
+            <a class="app pequeno" data-desc="Vale-alimentação e refeição Ticket." href="https://www.ticket.com.br/" target="_blank">
+                <img src="imagens/Ticket.png">
+                <span>Ticket</span>
+            </a>
+
+            <a class="app pequeno" data-desc="Portal da Secretaria da Fazenda do Paraná." href="http://www.fazenda.pr.gov.br/" target="_blank">
+                <img src="imagens/SecretariaFazenda.png">
+                <span>Secretaria Fazenda</span>
+            </a>
+
+            <a class="app pequeno" data-desc="Consulta de saldo e crédito CooperCred." href="https://www.coopercard.com.br/Portal/Pagina/Saldo" target="_blank">
+                <img src="imagens/CooperCred.png">
+                <span>CooperCred</span>
+            </a>
+
+            <a class="app pequeno" data-desc="Instituto Brasileiro de Geografia e Estatística." href="http://www.ibge.gov.br/" target="_blank">
+                <img src="imagens/Ibge.png">
+                <span>IBGE</span>
+            </a>
+
+            <a class="app pequeno" data-desc="Sistema do Grupo Central de Cobranças." href="https://sistema.grupocentralcobrancas.com.br/" target="_blank">
+                <img src="imagens/GrupoCentral.png">
+                <span>Grupo Central</span>
+            </a>
+
+            <a class="app pequeno cheia" data-desc="Vale-benefícios Alelo." href="https://www.meualelo.com.br/" target="_blank">
+                <img src="imagens/Alelo.png">
+                <span>Alelo</span>
+            </a>
+
+            <a class="app pequeno" data-desc="Sistema de consulta ao cadastro estadual (Sintegra)." href="http://www.sintegra.gov.br/" target="_blank">
+                <img src="imagens/Sintegra.png">
+                <span>Sintegra</span>
+            </a>
+
+            <a class="app pequeno" data-desc="Portal da Receita Federal do Brasil." href="https://www.gov.br/receitafederal/pt-br" target="_blank">
+                <img src="imagens/ReceitaFederal.png">
+                <span>Receita Federal</span>
+            </a>
+
+            <a class="app pequeno" data-desc="Cartão e crédito Cresol/PortalCard." href="https://www.portalcard.com.br/adm/DOTNET/Entrada_Principal.aspx" target="_blank">
+                <img src="imagens/Cresol.png">
+                <span>Cresol</span>
+            </a>
+
+            <a class="app pequeno" data-desc="Portal do fornecedor Grupo Marista." href="https://portalfornecedor.grupomarista.org.br" target="_blank">
+                <img src="imagens/Marista.png">
+                <span>Marista</span>
+            </a>
+
+            <a class="app pequeno" data-desc="Central de crédito BonusCred." href="https://central.bonuscred.com.br/" target="_blank">
+                <img src="imagens/BonusCred.png">
+                <span>BonusCred</span>
+            </a>
+
+            <a class="app pequeno" data-desc="Consulta de endereço pelo CEP nos Correios." href="https://buscacepinter.correios.com.br/app/endereco/index.php" target="_blank">
+                <img src="imagenS/Correios.png">
+                <span>Correios</span>
+            </a>
+
+             
+
+        </div>
+
+        <h2 style="margin-top:40px">Status dos Serviços</h2>
+
+        <div class="grade grade-servicos">
+
+            <a class="app pequeno servico" data-desc="Verificar se o Pix está fora do ar agora." href="https://downdetector.com.br/?q=Pix" target="_blank">
+                <span class="icone-servico">💠</span>
+                <span>Pix</span>
+            </a>
+
+            <a class="app pequeno servico" data-desc="Verificar status da Sefaz / NFe." href="https://downdetector.com.br/?q=Sefaz" target="_blank">
+                <span class="icone-servico">🏛️</span>
+                <span>Sefaz</span>
+            </a>
+
+            <a class="app pequeno servico" data-desc="Verificar status do Fiserv / Sitef (captura de pagamentos)." href="https://downdetector.com.br/?q=Fiserv" target="_blank">
+                <span class="icone-servico">💳</span>
+                <span>Fiserv</span>
+            </a>
+
+            <a class="app pequeno servico" data-desc="Verificar status do ErCard." href="https://downdetector.com.br/?q=ErCard" target="_blank">
+                <span class="icone-servico">🪪</span>
+                <span>ErCard</span>
+            </a>
+
+            <a class="app pequeno servico" data-desc="Verificar status do Mercafácil." href="https://downdetector.com.br/?q=Mercafacil" target="_blank">
+                <span class="icone-servico">🛒</span>
+                <span>Mercafácil</span>
+            </a>
+
+            <a class="app pequeno servico" data-desc="Verificar status do Senior (RH)." href="https://downdetector.com.br/?q=Senior" target="_blank">
+                <span class="icone-servico">👥</span>
+                <span>Senior</span>
+            </a>
+
+            <a class="app pequeno servico" data-desc="Verificar status do Cresol." href="https://downdetector.com.br/?q=Cresol" target="_blank">
+                <span class="icone-servico">🏦</span>
+                <span>Cresol</span>
+            </a>
+
+            <a class="app pequeno servico" data-desc="Verificar status do Alelo." href="https://downdetector.com.br/?q=Alelo" target="_blank">
+                <span class="icone-servico">🎟️</span>
+                <span>Alelo</span>
+            </a>
+
+        </div>
+
+    </div>
+
+    <aside class="coluna-lateral" id="secaoConsultas">
+
+        <h2>Consultas</h2>
+
+        <div class="card-consulta">
+
+            <!-- Seletor do tipo de consulta (abas) -->
+            <div class="tipo-consulta" role="tablist" aria-label="Tipo de consulta">
+                <input type="radio" name="tipoConsulta" id="tipoCep" value="cep" checked>
+                <label for="tipoCep" role="tab">📍 CEP / Endereço</label>
+
+                <input type="radio" name="tipoConsulta" id="tipoCnpj" value="cnpj">
+                <label for="tipoCnpj" role="tab">🏢 CNPJ</label>
+
+                <span class="tipo-consulta-indicador" aria-hidden="true"></span>
+            </div>
+
+            <!-- Bloco: CEP / Endereço -->
+            <div class="coluna-consulta" id="blocoCep">
+
+                <h3 class="titulo-coluna-consulta">📍 Consulta por CEP / Endereço</h3>
+
+                <div class="consulta-bloco">
+                    <label for="cepInput" class="sr-only">CEP ou endereço</label>
+                    <div class="consulta-linha">
+                        <div class="campo-pesquisa-container">
+                            <input type="text" id="cepInput" placeholder="Digite um CEP ou um endereço (ex: Rua Paraná)" autocomplete="off">
+                            <div id="dropdownEndereco" class="dropdown-endereco"></div>
+                        </div>
+                        <button type="button" id="cepBtn" class="btn-consulta">🔍 Pesquisar</button>
+                    </div>
+                </div>
+
+                <div id="mensagemCep" class="msg-consulta" style="display:none;"></div>
+
+                <div class="consulta-grid consulta-grid-1col">
+                    <div class="campo"><label>CEP</label><input type="text" id="cepResultado" readonly></div>
+                    <div class="campo"><label>Número</label><input type="text" id="numero" readonly></div>
+                    <div class="campo campo-largo"><label>Logradouro</label><input type="text" id="logradouro" readonly></div>
+                    <div class="campo"><label>Bairro</label><input type="text" id="bairro" readonly></div>
+                    <div class="campo"><label>Complemento</label><input type="text" id="complemento" readonly></div>
+                    <div class="campo"><label>Município</label><input type="text" id="municipio" readonly></div>
+                    <div class="campo"><label>UF</label><input type="text" id="uf" maxlength="2" readonly></div>
+                </div>
+
+                <button type="button" id="limparCepBtn" class="btn-limpar">Limpar</button>
+
+            </div>
+
+            <!-- Bloco: CNPJ -->
+            <div class="coluna-consulta" id="blocoCnpj" style="display:none;">
+
+                <h3 class="titulo-coluna-consulta">🏢 Consulta por CNPJ</h3>
+
+                <div class="consulta-bloco">
+                    <label for="cnpjInput">CNPJ</label>
+                    <div class="consulta-linha">
+                        <input type="text" id="cnpjInput" placeholder="Digite um CNPJ (14 dígitos)" autocomplete="off">
+                        <button type="button" id="cnpjBtn" class="btn-consulta">🔍 Pesquisar</button>
+                    </div>
+                </div>
+
+                <div id="mensagemCnpj" class="msg-consulta" style="display:none;"></div>
+
+                <div class="consulta-grid consulta-grid-1col">
+                    <div class="campo campo-largo"><label>Razão Social</label><input type="text" id="razaoSocial" readonly></div>
+                    <div class="campo campo-largo"><label>Nome Fantasia</label><input type="text" id="nomeFantasia" readonly></div>
+                    <div class="campo"><label>Situação Cadastral</label><input type="text" id="situacaoCadastral" readonly></div>
+                    <div class="campo"><label>Data de Abertura</label><input type="text" id="dataAbertura" readonly></div>
+                    <div class="campo campo-largo"><label>Natureza Jurídica</label><input type="text" id="naturezaJuridica" readonly></div>
+                    <div class="campo"><label>Capital Social</label><input type="text" id="capitalSocial" readonly></div>
+                    <div class="campo"><label>Telefone</label><input type="text" id="telefone" readonly></div>
+                    <div class="campo campo-largo"><label>CNAE Principal</label><input type="text" id="cnaePrincipal" readonly></div>
+                    <div class="campo campo-largo"><label>E-mail</label><input type="text" id="email" readonly></div>
+                    <div class="campo"><label>CEP</label><input type="text" id="cepCnpj" readonly></div>
+                    <div class="campo"><label>Número</label><input type="text" id="numeroCnpj" readonly></div>
+                    <div class="campo campo-largo"><label>Logradouro</label><input type="text" id="logradouroCnpj" readonly></div>
+                    <div class="campo"><label>Bairro</label><input type="text" id="bairroCnpj" readonly></div>
+                    <div class="campo"><label>Complemento</label><input type="text" id="complementoCnpj" readonly></div>
+                    <div class="campo"><label>Município</label><input type="text" id="municipioCnpj" readonly></div>
+                    <div class="campo"><label>UF</label><input type="text" id="ufCnpj" maxlength="2" readonly></div>
+                </div>
+
+                <button type="button" id="limparCnpjBtn" class="btn-limpar">Limpar</button>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+</div>
+
+</main>
+
+<footer class="rodape">
+    <div class="rodape-conteudo">
+
+        <div class="rodape-imagem-container">
+            <img
+                src="logo/grupoirani.png"
+                alt="Logo"
+                class="rodape-imagem"
+                onerror="this.parentElement.classList.add('sem-imagem'); this.remove();"
+            >
+        </div>
+
+        <div class="rodape-divisor"></div>
+
+        <div class="rodape-texto">
+            <span class="rodape-empresa">Portal Supermercados Irani</span>
+           
+
+    </div>
+</footer>
+
+
+<button id="botaoConsultas" class="botao-flutuante-consultas" title="Ir para Consultas" aria-label="Ir para a seção de Consultas">
+    <span class="seta-flutuante"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M440-800v487L216-537l-56 57 320 320 320-320-56-57-224 224v-487h-80Z"/></svg></span>
+    <span class="texto-flutuante">Consultas</span>
+</button>
+
+
+<!-- ===========================
+     PAINEL DE AVISOS (qualquer pessoa pode adicionar)
+=========================== -->
+
+<div id="painelAvisos" class="painel-avisos">
+
+    <div class="painel-avisos-cabecalho">
+        <strong>📢 Avisos do portal</strong>
+        <button type="button" id="fecharPainelAvisos" class="chatbot-botao-fechar" aria-label="Fechar">✕</button>
+    </div>
+
+    <div class="painel-avisos-corpo">
+
+        <form id="formNovoAviso" class="form-novo-aviso" autocomplete="off">
+            <textarea id="textoNovoAviso" placeholder="Escreva o aviso que todos vão ver..." maxlength="200" rows="3"></textarea>
+            <button type="submit" class="btn-consulta">Publicar aviso</button>
+        </form>
+
+        <div id="statusAvisos" class="msg-consulta" style="display:none;"></div>
+
+        <h4 class="titulo-lista-avisos">Avisos ativos</h4>
+        <ul id="listaAvisosAtuais" class="lista-avisos-atuais"></ul>
+
+    </div>
+
+</div>
+
+
+<!-- ===========================
+     CHATBOT FLUTUANTE (FAQ)
+=========================== -->
+
+<button id="chatbotBotao" class="chatbot-botao" title="Assistente Irani" aria-label="Abrir assistente virtual">
+    <span class="chatbot-icone-abrir">💬</span>
+    <span class="chatbot-icone-fechar">✕</span>
+</button>
+
+<div id="chatbotJanela" class="chatbot-janela">
+
+    <div class="chatbot-cabecalho">
+        <div class="chatbot-cabecalho-info">
+            <span class="chatbot-avatar">🤖</span>
+            <div>
+                <strong>Assistente Irani</strong>
+                <span class="chatbot-status"><span class="chatbot-status-bolinha"></span> online</span>
+            </div>
+        </div>
+        <button type="button" id="chatbotFechar" class="chatbot-botao-fechar" aria-label="Fechar assistente">✕</button>
+    </div>
+
+    <div id="chatbotMensagens" class="chatbot-mensagens"></div>
+
+    <div id="chatbotSugestoes" class="chatbot-sugestoes"></div>
+
+    <form id="chatbotForm" class="chatbot-form" autocomplete="off">
+        <input type="text" id="chatbotInput" placeholder="Digite sua dúvida..." autocomplete="off">
+        <button type="submit" class="chatbot-enviar" aria-label="Enviar mensagem">
+            <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="#ffffff"><path d="M120-160v-640l760 320-760 320Zm80-120 474-200-474-200v140l240 60-240 60v140Zm0 0v-400 400Z"/></svg>
+        </button>
+    </form>
+
+</div>
+
+</body>
+</html>
